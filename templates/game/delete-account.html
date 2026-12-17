@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delete Your Account | {{GAME}}</title>
+    <meta name="robots" content="noindex, nofollow" /><!-- keep: deletion pages stay out of search -->
+    <link rel="stylesheet" href="../../style.css" />
+    <link rel="icon" href="img/icon.png" />
+  </head>
+  <!-- use the same colours as this game's index.html -->
+  <body style="--base: {{#142849}}; --support: {{#cfdcf6}}; --accent: {{#ff7a2f}}; --ink: {{#e8eefb}}; --dim: {{#9fb0cf}}; --line: {{#2c4775}}; --on-support: {{#142849}}; --on-accent: {{#142849}}">
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brand" href="../../"><img src="../../assets/Graphicmismatchlogo.png" alt="" />GRAPHICMISMATCH</a>
+        <nav class="menu">
+          <a href="../../#releases">Games</a>
+          <a href="../../privacy/">Privacy</a>
+          <a href="../../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <nav class="subnav">
+        <a href="./">← {{GAME}}</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="delete-account.html">Delete account</a><!-- remove if no accounts -->
+      </nav>
+      <article class="policy">
+        <!-- ACCOUNT DELETION TEMPLATE. Only needed if players can make accounts or have
+             data stored online (Google Play asks for this URL). Keep the noindex line. -->
+        <h1>Delete Your {{GAME}} Account</h1>
+        <p>
+          This page explains how to delete your <strong>{{GAME}}</strong>
+          account and its data. {{GAME}} is developed by
+          <strong>GraphicMismatch</strong>.
+        </p>
+
+        <h2>Option 1: Delete in the game</h2>
+        <ol>
+          <li>{{Where the button is.}}</li>
+          <li>{{What to tap and confirm.}}</li>
+        </ol>
+
+        <h2>Option 2: Ask us by email</h2>
+        <p>
+          If you no longer have the game or cannot sign in, email
+          <a href="mailto:graphicmismatch.games@gmail.com?subject={{GAME}}%20account%20deletion">graphicmismatch.games@gmail.com</a>
+          with the subject <strong>"{{GAME}} account deletion"</strong>.
+          Include {{what we need to find the account}}. We will delete it
+          within 30 days and reply to confirm.
+        </p>
+
+        <h2>What is deleted</h2>
+        <ul>
+          <li>{{Data item}}</li>
+        </ul>
+
+        <p>See also the <a href="privacy.html">{{GAME}} Privacy Policy</a>.</p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>© {{YEAR}} GraphicMismatch</p>
+        <nav><a href="../../privacy/">All policies</a><a href="mailto:graphicmismatch.games@gmail.com">Email</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

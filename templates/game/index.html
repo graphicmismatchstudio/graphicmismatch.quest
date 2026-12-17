@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+  GAME PAGE TEMPLATE
+  1. Copy this whole folder to games/<slug>/ (lowercase, dashes: games/my-game/).
+  2. Replace every {{PLACEHOLDER}}. Search for "{{" to find any you missed.
+  3. Put images in games/<slug>/img/: icon.png (square), feature.png (1024x500),
+     and phone screenshots (540px wide .webp keeps pages light).
+  4. Pick the game's colours in the <body style="--base: {{#142849}}; --support: {{#cfdcf6}}; --accent: {{#ff7a2f}}; --ink: {{#e8eefb}}; --dim: {{#9fb0cf}}; --line: {{#2c4775}}; --on-support: {{#142849}}; --on-accent: {{#142849}}"> line. They theme this page,
+     its privacy pages, and should match its card on the home page.
+  5. Add a card to index.html (copy an existing one) and a line to privacy/index.html.
+  Delete sections you don't need. Pixel-art screenshots: keep class="shots pixel".
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{GAME}} | GraphicMismatch</title>
+    <meta name="description" content="{{ONE_LINE_PITCH}}" />
+    <meta name="robots" content="noindex" /><!-- DELETE THIS LINE in your copy, it only hides the template -->
+    <link rel="stylesheet" href="../../style.css" />
+    <link rel="icon" href="img/icon.png" />
+  </head>
+  <!-- 70/20/10 colour rule:
+       --base 70% page background · --support 20% top bar, footer, boxes · --accent 10% buttons, links, highlights
+       --ink / --dim text on base · --line hairlines on base · --on-support / --on-accent text on those colours.
+       Check --on-* text stays readable (4.5:1 contrast) on its colour. -->
+  <body style="--base: {{#142849}}; --support: {{#cfdcf6}}; --accent: {{#ff7a2f}}; --ink: {{#e8eefb}}; --dim: {{#9fb0cf}}; --line: {{#2c4775}}; --on-support: {{#142849}}; --on-accent: {{#142849}}">
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brand" href="../../"><img src="../../assets/Graphicmismatchlogo.png" alt="" />GRAPHICMISMATCH</a>
+        <nav class="menu">
+          <a href="../../#releases">Games</a>
+          <a href="../../privacy/">Privacy</a>
+          <a href="../../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="game-hero">
+        <div class="wrap">
+          <div>
+            <img class="icon" src="img/icon.png" alt="" />
+            <p class="kicker">{{GAME / APP}} · {{PLATFORM}}</p>
+            <h1 class="misprint">{{GAME_IN_CAPS}}</h1>
+            <p class="tagline">{{ONE_LINE_PITCH}}</p>
+            <div class="btns">
+              <a class="btn primary" href="{{STORE_URL}}" target="_blank" rel="noopener">{{GET IT ON …}}</a>
+              <a class="btn" href="{{SECOND_URL}}" target="_blank" rel="noopener">{{SECOND LINK}}</a>
+            </div>
+            <p class="status">{{e.g. Free · No ads · No in-app purchases}}</p>
+          </div>
+          <img class="art" src="img/feature.png" alt="{{GAME}} artwork" />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <h2 class="section-head"><span>01</span>About</h2>
+            <div class="prose">
+              <p>{{A paragraph or two about the game.}}</p>
+            </div>
+          </div>
+          <div>
+            <h2 class="section-head"><span>02</span>Details</h2>
+            <dl class="facts">
+              <dt>Platform</dt><dd>{{Android}}</dd>
+              <dt>Made with</dt><dd>{{Unity}}</dd>
+              <dt>Price</dt><dd>{{Free}}</dd>
+              <dt>Privacy</dt><dd><a href="privacy.html">Privacy policy</a></dd>
+              <!-- only if players can make accounts: -->
+              <dt>Account</dt><dd><a href="delete-account.html">Delete your account</a></dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <h2 class="section-head"><span>03</span>Features</h2>
+          <div class="features">
+            <!-- copy one .feature block per group -->
+            <div class="feature">
+              <h3>{{FEATURE GROUP}}</h3>
+              <ul>
+                <li>{{Point}}</li>
+                <li>{{Point}}</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <h2 class="section-head"><span>04</span>Screenshots</h2>
+          <div class="shots pixel">
+            <img src="img/{{shot-1}}.webp" alt="{{What the screenshot shows}}" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>© {{YEAR}} GraphicMismatch</p>
+        <nav><a href="privacy.html">{{GAME}} privacy</a><a href="../../privacy/">All policies</a><a href="mailto:graphicmismatch.games@gmail.com">Email</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

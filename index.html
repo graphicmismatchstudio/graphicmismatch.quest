@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GraphicMismatch Studio</title>
+    <meta name="description" content="GraphicMismatch is a tiny indie studio from India making small games and honest apps. No ads, no tracking." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/Graphicmismatchlogo.svg" />
+  </head>
+  <body class="studio">
+    <header class="topbar">
+      <div class="wrap">
+        <nav class="menu">
+          <a href="#releases">Games</a>
+          <a href="#about">About</a>
+          <a href="privacy/">Privacy</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="with-rail">
+    <main>
+      <section class="hero studio-hero">
+        <div class="wrap">
+          <h1><img class="wordmark" src="assets/header.webp" alt="GraphicMismatch" width="1800" height="600" /></h1>
+        </div>
+      </section>
+
+      <section id="releases" class="section">
+        <div class="wrap">
+          <h2 class="section-head"><span>01</span>Releases</h2>
+          <div class="cards">
+            <!-- One card per game: copy a card and change the link, image and text. -->
+            <a class="card" href="games/defrost/">
+              <img class="art" src="games/defrost/img/feature.png" alt="Defrost: an ice cube above a row of lava" />
+              <div class="body">
+                <div class="tags"><span class="tag">GAME</span><span class="tag">ANDROID</span></div>
+                <h3>DEFROST</h3>
+                <p>Dodge lava, catch water and keep your ice cube frozen in this fast arcade game.</p>
+                <span class="more">VIEW GAME →</span>
+              </div>
+            </a>
+
+            <a class="card" href="games/openfocus/">
+              <div class="art-icon" style="background: #24224f"><img src="games/openfocus/img/icon.png" alt="" /></div>
+              <div class="body">
+                <div class="tags"><span class="tag">APP</span><span class="tag">ANDROID</span><span class="tag">OPEN SOURCE</span></div>
+                <h3>OPENFOCUS</h3>
+                <p>An app blocker, focus timer and habit tracker, wrapped in a gentle RPG.</p>
+                <span class="more">VIEW APP →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap split">
+          <div id="about">
+            <h2 class="section-head"><span>02</span>About</h2>
+            <div class="prose">
+              <p>
+                GraphicMismatch is a small indie studio. We make short,
+                replayable games and small tools that respect your time.
+              </p>
+              <p class="dim">
+                Everything we ship has no ads and no analytics. If a game needs
+                online features, its privacy policy says exactly what is stored
+                and how to delete it.
+              </p>
+            </div>
+          </div>
+          <div id="contact">
+            <h2 class="section-head"><span>03</span>Contact</h2>
+            <dl class="facts">
+              <dt>Email</dt>
+              <dd><a href="mailto:graphicmismatch.games@gmail.com">graphicmismatch.games@gmail.com</a></dd>
+              <dt>Itch</dt>
+              <dd><a href="https://graphicmismatch.itch.io" target="_blank" rel="noopener">graphicmismatch.itch.io</a></dd>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/graphicmismatchstudio" target="_blank" rel="noopener">github.com/graphicmismatchstudio</a></dd>
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/graphicmismatch/" target="_blank" rel="noopener">@graphicmismatch</a></dd>
+              <dt>Made by</dt>
+              <dd><a href="https://graphicmismatch.github.io" target="_blank" rel="noopener">graphicmismatch</a></dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+    </main>
+      <aside class="rail" aria-label="Mismatch, a tiny game">
+        <div class="rail-head">
+          <p class="rail-title misprint">MIS<br />MATCH</p>
+          <dl class="rail-stats">
+            <dt>Score</dt><dd data-score>0</dd>
+            <dt>Best</dt><dd data-best>0</dd>
+          </dl>
+          <p class="rail-lives" data-lives aria-label="3 lives"></p>
+        </div>
+        <div class="rail-screen">
+          <canvas tabindex="0" aria-label="Game board. Arrow keys move, space swaps colour."></canvas>
+          <div class="rail-overlay">
+            <p class="rail-msg">Catch every block. Match its colour.</p>
+            <button type="button">PLAY</button>
+            <p class="rail-keys">← → move<br />SPACE swap<br />or click lanes</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>© 2026 GraphicMismatch</p>
+        <nav><a href="https://graphicmismatch.itch.io" target="_blank" rel="noopener">Itch</a><a href="https://github.com/graphicmismatchstudio" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/graphicmismatch/" target="_blank" rel="noopener">Instagram</a><a href="privacy/">Privacy policies</a><a href="mailto:graphicmismatch.games@gmail.com">Email</a></nav>
+      </div>
+    </footer>
+    <script src="assets/mismatch.js" defer></script>
+  </body>
+</html>
