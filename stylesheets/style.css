@@ -1,15 +1,6 @@
-/* GraphicMismatch Studio
-   Identity: "misprint". Pixel type printed in two inks that don't quite
-   line up.
 
-   Colour rule, 70 / 20 / 10:
-     --base     70%  page background
-     --support  20%  top bar, footer, cards, feature boxes
-     --accent   10%  buttons, links, numbers, the misprint offset, hovers
-   Text colours (--ink, --dim, --on-*) are neutrals and don't count.
-   Game pages set their own three colours on <body style="...">. */
-@font-face { font-family: 'GameFont'; src: url('assets/game.ttf'); font-display: swap; }
-@font-face { font-family: 'Cascadia Code'; src: url('assets/CascadiaMono.ttf'); font-display: swap; }
+@font-face { font-family: 'GameFont'; src: url('../assets/game.ttf'); font-display: swap; }
+@font-face { font-family: 'Cascadia Code'; src: url('../assets/CascadiaMono.ttf'); font-display: swap; }
 
 :root {
   --base: #131613;        /* dark paper */
@@ -79,14 +70,14 @@ h1, h2, h3, .pixel { font-family: var(--pixel); font-weight: normal; letter-spac
 body.studio {
   background:
     repeating-linear-gradient(0deg, transparent 0 3px, rgba(255, 255, 255, 0.018) 3px 4px),
-    url('assets/background.webp') center bottom / cover no-repeat fixed,
+    url('../assets/background.webp') center bottom / cover no-repeat fixed,
     var(--base);
   /* fill the window on short pages, footer pinned to the bottom */
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
-body.studio > main, .with-rail { flex: 1; }
+body.studio > main { flex: 1; }
 /* `fixed` backgrounds render badly on iOS Safari */
 @media (max-width: 760px), (hover: none) {
   body.studio { background-attachment: scroll, scroll; }
@@ -189,61 +180,6 @@ body.studio > main, .with-rail { flex: 1; }
 .footer a { color: var(--on-support); opacity: 0.8; }
 .footer a:hover { color: var(--on-support); opacity: 1; }
 .footer nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
-
-/* ===== MISMATCH, the game on the right edge (home page, wide screens only) ===== */
-.rail { display: none; }
-@media (min-width: 1200px) {
-  /* page content and the game side by side, between the nav bar and the footer */
-  .with-rail { display: grid; grid-template-columns: minmax(0, 1fr) 128px; }
-  .rail {
-    display: flex;
-    flex-direction: column;
-    position: sticky;
-    top: var(--topbar-h, 59px);   /* set by mismatch.js to the nav bar's real height */
-    height: calc(100vh - var(--topbar-h, 59px));
-    z-index: 5;
-    background: #0b0e0b;
-    box-shadow: -2px 0 0 var(--support);
-    font-size: 0.75rem;
-    line-height: 1.4;
-  }
-}
-.rail-head { padding: 0.9rem 0.75rem 0.6rem; border-bottom: 2px solid var(--support); }
-.rail-title { font-family: var(--pixel); font-size: 1.05rem; letter-spacing: 0.08em; line-height: 1.15; margin-bottom: 0.6rem; }
-.rail-stats { display: grid; grid-template-columns: auto 1fr; gap: 0 0.5rem; color: var(--dim); }
-.rail-stats dd { color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
-.rail-lives { display: flex; gap: 2px; height: 16px; margin-top: 0.5rem; }
-.rail-lives i { width: 16px; height: 16px; background: var(--life) center / contain no-repeat; image-rendering: pixelated; }
-/* board pinned to the bottom: when the rail shrinks near the footer, only the top is cropped */
-.rail-screen { position: relative; flex: 1; min-height: 0; overflow: hidden; }
-.rail canvas { position: absolute; left: 0; bottom: 0; display: block; width: 128px; image-rendering: pixelated; cursor: pointer; }
-.rail canvas:focus { outline: none; }
-.rail canvas:focus-visible { outline: 2px dashed var(--accent); outline-offset: -2px; }
-.rail-overlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.9rem;
-  padding: 0 0.75rem;
-  background: rgba(11, 14, 11, 0.82);
-  text-align: center;
-}
-.rail-overlay[hidden] { display: none; }
-.rail-overlay button {
-  font: inherit;
-  font-family: var(--pixel);
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  padding: 0.55rem 0;
-  border: 0;
-  background: var(--accent);
-  color: var(--on-accent);
-  cursor: pointer;
-}
-.rail-overlay button:hover { box-shadow: 3px 3px 0 var(--support); }
-.rail-keys { color: var(--dim); }
 
 @media (max-width: 760px) {
   .hero { padding: 3rem 0 2.5rem; }

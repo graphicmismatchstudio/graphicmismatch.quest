@@ -1,0 +1,18 @@
+[
+  {
+    "title": "DEFROST",
+    "href": "games/defrost/",
+    "tags": ["GAME", "ANDROID"],
+    "description": "Dodge lava, catch water and keep your ice cube frozen in this fast arcade game.",
+    "more": "VIEW GAME →",
+    "image": { "src": "games/defrost/img/feature.png", "alt": "Defrost: an ice cube above a row of lava" }
+  },
+  {
+    "title": "OPENFOCUS",
+    "href": "games/openfocus/",
+    "tags": ["APP", "ANDROID", "OPEN SOURCE"],
+    "description": "An app blocker, focus timer and habit tracker, wrapped in a gentle RPG.",
+    "more": "VIEW APP →",
+    "icon": { "src": "games/openfocus/img/icon.png", "bg": "#24224f" }
+  }
+]

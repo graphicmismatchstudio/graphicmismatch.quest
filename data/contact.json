@@ -1,0 +1,6 @@
+[
+  { "label": "Email", "text": "contact@graphicmismatch.com", "href": "mailto:contact@graphicmismatch.com" },
+  { "label": "Itch", "text": "graphicmismatch.itch.io", "href": "https://graphicmismatch.itch.io" },
+  { "label": "GitHub", "text": "github.com/graphicmismatchstudio", "href": "https://github.com/graphicmismatchstudio" },
+  { "label": "Instagram", "text": "@graphicmismatch", "href": "https://www.instagram.com/graphicmismatch/" }
+]
