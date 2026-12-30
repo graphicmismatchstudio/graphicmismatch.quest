@@ -133,6 +133,9 @@ body.studio > main { flex: 1; }
 .btn:hover { color: var(--ink); transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--accent); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn.primary:hover { color: var(--on-accent); box-shadow: 4px 4px 0 var(--support); }
+/* big button on top, the two others share its width below */
+.btns:has(.big) { display: grid; grid-template-columns: auto auto; width: fit-content; text-align: center; }
+.btn.big { grid-column: 1 / -1; font-size: 1.25rem; padding: 1rem 1.6rem; }
 
 /* ===== GAME PAGE ===== */
 .game-hero { padding: 3.5rem 0; }
